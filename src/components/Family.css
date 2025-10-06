@@ -1,0 +1,11 @@
+.family-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,.06);
+  max-width: 340px;
+  margin: 12px 0;
+}
+.member { margin: 6px 0; }
+.emoji { margin-right: 6px; }
